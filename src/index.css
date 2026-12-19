@@ -1,0 +1,12 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  background-color: #faf6ef;
+}
+
+button,
+input {
+  font-family: Arial, sans-serif;
+}
